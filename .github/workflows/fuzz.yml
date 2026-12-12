@@ -40,7 +40,7 @@ jobs:
       # dtolnay/rust-toolchain pinned to commit SHA (reused, no new SHA).
       # nightly is required: cargo-fuzz / libFuzzer need nightly features.
       - name: Install Rust nightly toolchain
-        uses: dtolnay/rust-toolchain@a54c7afa936fefeb4456b2dd8068152669aa8203
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31
         with:
           toolchain: nightly
 
